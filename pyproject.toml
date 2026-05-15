@@ -1,0 +1,13 @@
+[project]
+name = "feed-flow-c84f"
+version = "1.0.0"
+description = "A personal feed and community activity flow platform."
+authors = [
+    { name = "Zachary", email = "zachary@example.com" }
+]
+dependencies = [
+    "Django>=5.2.3",
+    "asgiref>=3.8.1",
+    "pillow>=11.2.1",
+    "sqlparse>=0.5.3"
+]
